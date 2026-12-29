@@ -1,0 +1,9 @@
+{
+  "name": "agent-kit",
+  "version": "1.0.0",
+  "description": "Free tools for your agent, with no sign-up: web pages as Markdown, charts, MP3s, favicons, time zones, and the right book on AI at work.",
+  "author": { "name": "Ciro Cesar Maciel", "url": "https://ciromaciel.click" },
+  "homepage": "https://ciromaciel.click/developers",
+  "repository": "https://github.com/ciro-maciel/agent-kit",
+  "license": "MIT"
+}

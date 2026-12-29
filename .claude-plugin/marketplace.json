@@ -1,0 +1,6 @@
+{
+  "name": "agent-kit",
+  "owner": { "name": "Ciro Cesar Maciel", "url": "https://ciromaciel.click" },
+  "metadata": { "description": "Free tools for your agent, by Ciro Cesar Maciel." },
+  "plugins": [{ "name": "agent-kit", "source": "./", "description": "Skills and MCP servers for reading pages, drawing charts, making speech and favicons, comparing time zones and finding a book.", "category": "productivity" }]
+}

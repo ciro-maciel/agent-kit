@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ciromaciel"
+version = "1.0.0"
+description = "Client for the free Ciro Cesar Maciel API: web pages as Markdown, charts, speech, favicons and time zones. No key needed."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ciro Cesar Maciel" }]
+keywords = ["api", "markdown", "charts", "text-to-speech", "mcp"]
+
+[project.urls]
+Homepage = "https://ciromaciel.click/developers"
+Repository = "https://github.com/ciro-maciel/agent-kit"
+
+[tool.setuptools]
+packages = ["ciromaciel"]

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "agent-kit",
+  "version": "1.0.0",
+  "displayName": "Agent Kit by Ciro Cesar Maciel",
+  "description": "Free tools for your agent, with no sign-up: read web pages as Markdown, draw charts, make MP3s and favicons, compare time zones, and find the right book on AI at work.",
+  "author": { "name": "Ciro Cesar Maciel", "url": "https://ciromaciel.click" },
+  "homepage": "https://ciromaciel.click/developers",
+  "repository": "https://github.com/ciro-maciel/agent-kit",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://ciromaciel.click/legal/privacy",
+  "termsOfServiceUrl": "https://ciromaciel.click/legal/terms",
+  "keywords": ["mcp", "skills", "markdown", "charts", "text-to-speech", "favicon", "time-zones", "books"]
+}

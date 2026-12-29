@@ -1,0 +1,18 @@
+name: Check
+on:
+    push:
+        branches: [main]
+    pull_request:
+permissions:
+    contents: read
+jobs:
+    check:
+        runs-on: ubuntu-latest
+        timeout-minutes: 5
+        steps:
+            - uses: actions/checkout@v4
+            - run: node scripts/check.mjs
+            - run: node --test clients/js/
+            - run: python3 -m unittest discover clients/python
+            - run: go test ./...
+              working-directory: clients/go

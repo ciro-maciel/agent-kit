@@ -1,0 +1,19 @@
+{
+  "name": "@ciromaciel/api",
+  "version": "1.0.0",
+  "description": "Client for the free Ciro Cesar Maciel API: web pages as Markdown, charts, speech, favicons and time zones. No key needed.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "files": ["index.js", "index.d.ts", "README.md"],
+  "sideEffects": false,
+  "engines": { "node": ">=18" },
+  "keywords": ["api", "markdown", "charts", "text-to-speech", "favicon", "mcp"],
+  "author": "Ciro Cesar Maciel (https://ciromaciel.click)",
+  "homepage": "https://ciromaciel.click/developers",
+  "repository": { "type": "git", "url": "git+https://github.com/ciro-maciel/agent-kit.git", "directory": "clients/js" },
+  "bugs": "https://github.com/ciro-maciel/agent-kit/issues",
+  "license": "MIT",
+  "publishConfig": { "access": "public" }
+}

@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "ciromaciel-tools": { "type": "http", "url": "https://mcp.tools.ciromaciel.click/mcp" },
+    "ciromaciel-docs": { "type": "http", "url": "https://api.ciromaciel.click/docs/mcp" }
+  }
+}
