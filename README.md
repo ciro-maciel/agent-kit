@@ -1,5 +1,7 @@
 # Agent Kit
 
+[Português do Brasil](README.pt-BR.md)
+
 **Free tools for your agent, with no sign-up.** Read web pages as Markdown, draw charts, make MP3s and favicons, compare time zones, and find the right book on AI at work.
 
 By [Ciro Cesar Maciel](https://ciromaciel.click?ref=oss-agent-kit). The documentation is at [ciromaciel.click/developers](https://ciromaciel.click/developers?ref=oss-agent-kit).
